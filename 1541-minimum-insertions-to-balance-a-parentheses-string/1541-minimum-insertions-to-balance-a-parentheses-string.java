@@ -1,28 +1,30 @@
 class Solution {
     public int minInsertions(String s) {
         int insertions = 0;
-        int neededRight = 0;
-        
+        int need = 0; // Number of ')' needed to balance open '('s
+
         for (int i = 0; i < s.length(); i++) {
             char c = s.charAt(i);
-            
+
             if (c == '(') {
-                // If neededRight is odd, the previous '(' only got one ')'
-                if (neededRight % 2 != 0) {
-                    insertions++; // Insert one ')'
-                    neededRight--;
+                // If an odd number of ')' is currently needed, insert one ')'
+                // to finish the previous pair before starting a new '('
+                if (need % 2 == 1) {
+                    insertions++;
+                    need--;
                 }
-                neededRight += 2;
+                need += 2;
             } else { // c == ')'
-                neededRight--;
-                // Unmatched ')' found
-                if (neededRight < 0) {
-                    insertions++; // Insert one '('
-                    neededRight += 2; // '(' needs 2 ')', and we already consumed one
+                need--;
+                if (need < 0) {
+                    // Insert one '(' to match this ')', which creates 2 needed ')'s
+                    // minus this 1 ')' -> net 1 ')' still needed
+                    insertions++;
+                    need = 1;
                 }
             }
         }
-        
-        return insertions + neededRight;
+
+        return insertions + need;
     }
 }
