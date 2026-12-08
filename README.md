@@ -214,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0231-power-of-two) |
 | [0233-number-of-digit-one](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0233-number-of-digit-one) |
 | [0241-different-ways-to-add-parentheses](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0241-different-ways-to-add-parentheses) |
+| [0258-add-digits](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0258-add-digits) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/Dhananjaya-Dev/leetcode/tree/master/1201-ugly-number-iii) |
@@ -600,6 +601,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0258-add-digits) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Dhananjaya-Dev/leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Dhananjaya-Dev/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/Dhananjaya-Dev/leetcode/tree/master/3360-stone-removal-game) |
@@ -665,6 +667,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0204-count-primes) |
+| [0258-add-digits](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0258-add-digits) |
 | [1201-ugly-number-iii](https://github.com/Dhananjaya-Dev/leetcode/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Dhananjaya-Dev/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Primality Test
