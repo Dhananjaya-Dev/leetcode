@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0274-h-index) |
+| [0275-h-index-ii](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0275-h-index-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Dhananjaya-Dev/leetcode/tree/master/1202-smallest-string-with-swaps) |
@@ -569,6 +570,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0268-missing-number) |
+| [0275-h-index-ii](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0275-h-index-ii) |
 | [1201-ugly-number-iii](https://github.com/Dhananjaya-Dev/leetcode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Dhananjaya-Dev/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/Dhananjaya-Dev/leetcode/tree/master/3934-smallest-unique-subarray) |
