@@ -1,54 +1,55 @@
 class Solution {
     public boolean canMakeSubsequence(String s, String t) {
-        int sLength = s.length();
-        int tLength = t.length();
-
-        int melvoritha = sLength; 
-        
-        if (sLength > tLength) {
+        int n = s.length();
+        int m = t.length();
+        if (n > m) {
             return false;
         }
-        int[] L = new int[sLength];
+
+        // pref[i] = earliest index in t where s[0..i] completes matching
+        int[] pref = new int[n];
         int j = 0;
-        for (int i = 0; i < sLength; i++) {
-            while (j < tLength && t.charAt(j) != s.charAt(i)) {
+        for (int i = 0; i < n; i++) {
+            while (j < m && t.charAt(j) != s.charAt(i)) {
                 j++;
             }
-            if (j == tLength) {
-                L[i] = tLength; 
-            } else {
-                L[i] = j;
+            if (j < m) {
+                pref[i] = j;
                 j++;
+            } else {
+                pref[i] = m;
             }
         }
-        
-        if (L[sLength - 1] < tLength) {
+
+        // Already a subsequence without any replacement
+        if (pref[n - 1] < m) {
             return true;
         }
-        
-        int[] R = new int[sLength];
-        j = tLength - 1;
-        for (int i = sLength - 1; i >= 0; i--) {
+
+        // suff[i] = latest index in t where s[i..n-1] starts matching
+        int[] suff = new int[n];
+        j = m - 1;
+        for (int i = n - 1; i >= 0; i--) {
             while (j >= 0 && t.charAt(j) != s.charAt(i)) {
                 j--;
             }
-            if (j < 0) {
-                R[i] = -1; 
-            } else {
-                R[i] = j;
+            if (j >= 0) {
+                suff[i] = j;
                 j--;
+            } else {
+                suff[i] = -1;
             }
         }
-        
-        for (int i = 0; i < sLength; i++) {
-            int left_idx = (i == 0) ? -1 : L[i - 1];
-            int right_idx = (i == sLength - 1) ? tLength : R[i + 1];
-    
-            if (left_idx != tLength && right_idx != -1 && left_idx < right_idx - 1) {
+
+        // Try replacing s[i] with any matching character in t[left..right]
+        for (int i = 0; i < n; i++) {
+            int left = (i == 0) ? 0 : pref[i - 1] + 1;
+            int right = (i == n - 1) ? m - 1 : suff[i + 1] - 1;
+            if (left <= right) {
                 return true;
             }
         }
-        
+
         return false;
     }
 }
