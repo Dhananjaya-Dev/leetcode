@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0283-move-zeroes) |
 | [0284-peeking-iterator](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0284-peeking-iterator) |
 | [0287-find-the-duplicate-number](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0300-longest-increasing-subsequence](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Dhananjaya-Dev/leetcode/tree/master/1202-smallest-string-with-swaps) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0241-different-ways-to-add-parentheses](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0264-ugly-number-ii](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0279-perfect-squares) |
+| [0300-longest-increasing-subsequence](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Dhananjaya-Dev/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Dhananjaya-Dev/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Dhananjaya-Dev/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -697,6 +699,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0275-h-index-ii](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0275-h-index-ii) |
 | [0278-first-bad-version](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0300-longest-increasing-subsequence](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [1201-ugly-number-iii](https://github.com/Dhananjaya-Dev/leetcode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Dhananjaya-Dev/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/Dhananjaya-Dev/leetcode/tree/master/3934-smallest-unique-subarray) |
@@ -995,4 +998,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0543-diameter-of-binary-tree) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
