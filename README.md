@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0051-n-queens) |
 | [0128-longest-consecutive-sequence](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0134-gas-station) |
@@ -391,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0051-n-queens) |
 | [0131-palindrome-partitioning](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0131-palindrome-partitioning) |
 | [0140-word-break-ii](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0140-word-break-ii) |
 | [0212-word-search-ii](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0212-word-search-ii) |
@@ -902,4 +904,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Dhananjaya-Dev/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
