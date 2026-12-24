@@ -295,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0273-integer-to-english-words](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0273-integer-to-english-words) |
 | [0279-perfect-squares](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0279-perfect-squares) |
 | [0282-expression-add-operators](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0282-expression-add-operators) |
+| [0319-bulb-switcher](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/Dhananjaya-Dev/leetcode/tree/master/1201-ugly-number-iii) |
@@ -1018,4 +1019,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0300-longest-increasing-subsequence) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Dhananjaya-Dev/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
